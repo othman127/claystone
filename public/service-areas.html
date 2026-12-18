@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service areas | Claystone Landscaping</title>
+<meta name="description" content="Find the team serving your part of Texas. Select a region to explore local services and start a request for your property.">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body data-default="Help me decide" class="season">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mark" viewBox="0 0 60 51"><g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+<path d="M3 27Q28 26 49 44M6 34Q23 34 39 48M12 42L26 48M29 32Q41 25 57 25M37 36Q46 32 55 32M45 40L52 39M18 24A12 12 0 0 1 42 22M30 2V7M19 5L21 9M10 12L14 15M5 20L10 21M41 5L39 9M50 12L46 15M55 19L50 20"/></g></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12L13 20" stroke="currentColor" fill="none" stroke-width="1.6"/></symbol>
+</svg>
+<main>
+<section class="hero compact" id="home" aria-label="Service areas">
+<img class="scene" src="assets/design.webp" alt="" fetchpriority="high"><header>
+<a class="logo" href="index.html"><svg><use href="#mark"/></svg><span>Claystone<small>Landscaping</small></span></a>
+<nav id="links" aria-label="Main"><a href="index.html">Home</a><div class="submenu"><button id="serviceBtn" aria-expanded="false" aria-controls="choices">Services <span aria-hidden="true">⌄</span></button><div id="choices" hidden><a href="landscape-design.html">Landscape design</a><a href="hardscaping.html">Hardscaping & patios</a><a href="lawn-maintenance.html">Lawn maintenance</a><a href="winter-care.html">Winter care</a></div></div><a href="gallery.html">Projects</a><a href="about.html">About us</a><a href="service-areas.html" aria-current="page">Service areas</a><a href="contact.html">Contact</a></nav>
+<button class="pill quote">Get a free quote <i></i></button>
+<button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false"><b></b><b></b></button>
+</header>
+<div class="intro"><div class="tag">Our service areas</div><h1>Across Texas,<br><em>close to home.</em></h1>
+<p>Find the team serving your part of Texas. Select a region to explore local services and start a request for your property.</p><div class="actions"><button class="pill quote">Get a free quote <i></i></button><a class="under" href="#regions">Find your region <i></i></a></div></div></section><section class="block split" id="regions">
+<div>
+<div class="tag">Our Texas branches</div>
+<h2>Statewide service.<br>Local crews.</h2>
+<p>From an El Paso courtyard to a Houston backyard, your local branch plans the work around your soil, weather, and watering schedule. Choose a region to see nearby cities and local services.</p>
+<label for="region">Service region</label>
+<select id="region"></select>
+<div aria-live="polite" class="local"><h3 id="places"></h3><p id="focus"></p></div>
+<button class="under quote" data-local="true">Contact this branch <i></i></button>
+</div>
+<div class="map" role="group" aria-label="Choose a Texas region">
+<svg viewBox="0 0 500 480" aria-hidden="true">
+<defs><pattern id="ridges" width="110" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><path d="M0 23Q27 3 55 23T110 23" fill="none" stroke="#789566" stroke-width="46" opacity=".08"/></pattern></defs>
+<path id="texas" d="M151 16L253 19 252 111 270 119 284 118 290 126 311 129 322 137 336 134 346 142 360 137 368 145 393 136 412 140 426 148 454 150 457 218 470 248 464 283 463 300 445 302 424 315 419 304 413 313 414 322 387 340 372 343 369 351 351 364 349 379 340 388 342 420 353 458 333 453 315 446 295 444 282 432 273 410 262 404 258 380 246 370 233 346 220 317 194 295 171 293 160 300 146 326 127 315 98 295 91 269 61 240 46 220 17 194 146 197Z" fill="#d9e6c3" stroke="#94a980" stroke-width="2"/>
+
+<clipPath id="outline"><use href="#texas"/></clipPath><rect width="500" height="480" clip-path="url(#outline)" fill="url(#ridges)"/>
+</svg></div>
+</section><section class="block options" id="options"><div class="tag">Before your visit</div><h2>Help us plan the trip.</h2><div class="cards"><article><h3>Your location</h3><p>Include your property ZIP code and nearest town, especially for rural addresses or newly built neighborhoods.</p></article><article><h3>Access to the yard</h3><p>Mention gated entries, narrow side yards, or steep driveways so your crew can plan equipment access.</p></article><article><h3>Your schedule</h3><p>Share any important dates. Your branch will confirm availability and any travel costs before arranging a visit.</p></article></div></section></main>
+<footer class="block" id="contact">
+<div class="row outreach"><div><div class="tag">Contact us</div><h2>Let’s talk about your yard.</h2></div><button class="pill quote">Get a free quote <i></i></button></div>
+<div class="directory">
+<div><a class="logo" href="index.html"><svg><use href="#mark"/></svg><span>Claystone<small>Landscaping</small></span></a><p>Residential landscape design, construction, and care across Texas.</p><a class="under" href="service-areas.html">Find your local branch <i></i></a></div>
+<div><h3>Services</h3><a href="landscape-design.html">Landscape design</a><a href="hardscaping.html">Hardscaping &amp; patios</a><a href="lawn-maintenance.html">Lawn maintenance</a><a href="winter-care.html">Winter care</a><a href="gallery.html">Project gallery</a></div>
+<div><h3>About us</h3><a href="about.html">About Claystone</a><a href="about.html#process">Our process</a><a href="service-areas.html">Texas service areas</a><a href="contact.html#faq">Common questions</a></div>
+<div><h3><a href="contact.html">Contact us</a></h3><button class="quote">Request an estimate</button><button class="quote" data-topic="General question">General inquiries</button><button class="quote" data-topic="Existing project">Existing customers</button><button class="quote" data-topic="Maintenance scheduling">Schedule maintenance</button></div>
+</div>
+<div class="fine"><span>© 2026 Claystone Landscaping</span><button id="privacyBtn">Privacy</button><button id="accessBtn">Accessibility</button><a href="#home">Back to top ↑</a></div>
+</footer>
+<dialog aria-labelledby="title"><button class="close" aria-label="Close">×</button>
+<div class="tag" id="purpose">Free estimate</div><h2 id="title">Your project</h2>
+<form>
+<label>Full name<input name="Name" required autocomplete="name" maxlength="80"></label>
+<label>Email<input name="Email" type="email" required autocomplete="email"></label>
+<label>Phone (optional)<input name="Phone" type="tel" autocomplete="tel"></label>
+<label>ZIP code<input name="ZIP" autocomplete="postal-code" inputmode="numeric" required pattern="[0-9]{5}" maxlength="5" title="Enter five digits"></label>
+<label class="wide">Region<select name="Region"><option>Match by ZIP code</option></select></label>
+<label class="wide">How can we help?<select name="Service"><option>Help me decide</option><option>Landscape design</option><option>Hardscaping & patios</option><option>Lawn & garden care</option><option>Winter care</option><option>General question</option><option>Existing project</option><option>Maintenance scheduling</option><option>Accessibility feedback</option></select></label>
+<label id="winterTask" class="wide">Winter service<select name="Winter service"><option>Help me decide</option><option>Yard cleanup</option><option>Freeze protection</option><option>Post-freeze visit</option><option>Recurring winter care</option></select></label>
+<label class="wide">Tell us more<textarea name="Details" rows="3" maxlength="800"></textarea></label>
+<small class="wide" id="notice">Preview only. Your request stays on this device and won’t be sent.</small>
+<button class="pill wide" id="submit">Preview request <i></i></button>
+</form><div id="review" hidden><pre></pre><p>Nothing has been sent. You can save this request for later.</p><a class="pill" download="project-request.txt">Save request</a> <button class="under">Edit</button></div>
+</dialog>
+<dialog id="info" aria-labelledby="infoTitle"><button class="close" aria-label="Close">×</button><h2 id="infoTitle"></h2><p id="infoText"></p><button class="pill quote" data-topic="Accessibility feedback">Share feedback <i></i></button></dialog>
+</body></html>
